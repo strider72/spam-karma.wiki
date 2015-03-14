@@ -1,5 +1,3 @@
-# Spam Karma
-
 Spam Karma is a plugin for WordPress that is meant to stop all forms of automated Blog spam effortlessly, while remaining as unobtrusive as possible to regular commenters.  It is a modular system that itself includes various plugins, each of which examines a certain aspect of an incoming comment and assigns a positive or negative Karma score depending on whether that aspect seems "spammy" or not. (For example, one plugin looks at how long the poster was on the page before posting a comment.  If they posted extremely quickly after loading the page, it's more likely that's a spambot.)  All of the individual scores are added up, and if the comment's total is too low, it's blocked.
 
 The strength of each plugin can be controlled by the Admin.  For example, one plugin assigns a score depending on the age of the post being commented on, but if your blog tends to get legitimate comments on old posts, you might turn the strength of that down, or turn it off entirely.
